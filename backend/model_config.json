@@ -1,0 +1,13 @@
+{
+    "project": "AI-Based Crop Disease Detection System",
+    "model_name": "MobileNetV2",
+    "num_classes": 38,
+    "image_size": 224,
+    "input_channels": 3,
+    "batch_size": 32,
+    "training_epochs_completed": 9,
+    "best_validation_accuracy": 0.95916,
+    "test_accuracy": 0.9608,
+    "test_loss": 0.1188,
+    "class_names_file": "class_names.json"
+}

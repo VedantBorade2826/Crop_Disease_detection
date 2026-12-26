@@ -1,0 +1,25 @@
+# Python / Backend
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Raw Training Dataset Images (800+ MB, 54k files)
+crop_disease_app/train/
+crop_disease_app/val/
+crop_disease_app/test/
+crop_disease_app/new dataset/
+
