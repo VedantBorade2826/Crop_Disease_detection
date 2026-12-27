@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://crop-disease-detection-system-yo7z.onrender.com/api/:path*"
+    }
+  ]
+}
